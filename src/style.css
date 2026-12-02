@@ -164,3 +164,44 @@ button:hover {
     grid-template-columns: 1fr;
   }
 }
+
+#lista-oficinas {
+    display: grid;
+    gap: .75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#lista-oficinas li {
+    padding: 1rem 1.2rem;
+    border: 1px solid #d5e2dd;
+    border-left: 4px solid #532d84;
+    border-radius: .85rem;
+    background: #fff;
+    overflow-wrap: anywhere;
+}
+
+.categoria {
+    display: inline-block;
+    padding: .18rem .6rem;
+    border-radius: 1rem;
+    background: #e1f3eb;
+    color: #2d1653;
+    font-size: .78rem;
+    font-weight: 700;
+}
+
+#lista-oficinas h3 {
+    margin: .45rem 0 .15rem;
+    font-size: 1.18rem;
+}
+
+#lista-oficinas p {
+    margin: .35rem 0 0;
+}
+
+.detalhes {
+    color: #46635b;
+    font-size: .9rem;
+}

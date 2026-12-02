@@ -67,8 +67,7 @@
             </div>
 
             <div class="acoes-formulario">
-                <button id="botao-cadastrar" type="button">Cadastrar oficina</button>
-                <button id="botao-cancelar" type="button" class="secundario" hidden>Cancelar edição</button>
+                <button  type="button" onclick="cadastrarOficinas()">Cadastrar oficina</button>
             </div>
             <p id="mensagem" role="status"></p>
         </section>
@@ -79,18 +78,6 @@
         </section>
     </main>
 
-    <template id="modelo-oficina">
-        <li class="card">
-            <span class="categoria"></span>
-            <h3 class="nome"></h3>
-            <p class="detalhes"></p>
-            <p class="capacidade detalhes"></p>
-            <p class="descricao"></p>
-            <div class="acoes-card">
-                <button type="button" class="secundario editar">Editar</button>
-                <button type="button" class="excluir">Excluir</button>
-            </div>
-        </li>
-    </template>
+
 </body>
 </html>
